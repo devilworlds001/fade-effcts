@@ -1,0 +1,87 @@
+<html>
+<head>
+<style>
+.d1{
+background-image: url("img5.jpg");
+background-size:cover;
+height:200px;
+width:200px;
+border:2px solid red;
+background-color:gray;
+}
+#d3{
+background-image: url("img2.jpg");
+background-size:cover;
+height:200px;
+width:300px;
+border:5px dotted red;
+background-color:pink;
+}
+#d4{
+background-image: url("img3.jpg");
+background-size:cover;
+height:200px;
+width:300px;
+border:12px double red;
+background-color:maroon;
+}
+#d5{
+background-image: url("image.jpg");
+background-size:cover;
+height:200px;
+width:300px;
+border:25px groove purple;
+background-color:beige;
+}
+#d6{
+background-image: url("img4.jpg");
+background-size:cover;
+height:300px;
+width:300px;
+border:12px inset red;
+background-color:azure;
+}
+</style>
+</head>
+<body>
+<script src="jquery.js"></script>
+<script>
+$(document).ready(function(){
+$("#btn1").click(function(){
+$(".d1").hide();
+});
+$("#btn2").click(function(){
+$(".d1").show();
+});
+$("#btn3").click(function(){
+$("#d3").fadeIn(3000);
+});
+$("#btn4").click(function(){
+$("#d4").fadeOut("slow");
+});
+$("#btn5").click(function(){
+$("#d5").fadeToggle(2000);
+});
+$("#btn6").click(function(){
+$("#d6").fadeTo("slow",0.3);
+});
+});
+</script>
+<div class="d1"></div>
+<button id="btn1">HIDE</button>
+<button id="btn2">SHOW</button><br><br>
+
+<div id="d3"style="display:none;""></div>
+<button id="btn3">FADEIN</button><br><br>
+
+<div id="d4"></div>
+<button id="btn4">FADEOUT</button><br><br>
+
+<div id="d5"></div>
+<button id="btn5">FADETOGGLE</button><br><br>
+
+<div id="d6"></div>
+<button id="btn6">FADETO</button><br><br>
+
+</body>
+</html>
